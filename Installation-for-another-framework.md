@@ -1,4 +1,4 @@
-If you are using another Framework, than you have to setup the configuration by yourself. This file must match the following boilerplate.
+If you are using another Framework such as Zend, than you have to setup the configuration by yourself. This file must match the following boilerplate.
 
 ```
 <?php
