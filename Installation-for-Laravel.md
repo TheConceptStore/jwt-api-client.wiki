@@ -16,6 +16,8 @@ Afterwards, you need to publish the configuration file. When you've published it
 
 The authentication section is the most important section. In this part, you have to specify what type of authentication you want to use. If you want to start using basic authentication, an username and password are required. The other one is the token type. In this case, you need to provide an JWT token.
 
+[Click here](https://github.com/TheConceptStore/jwt-api-client/wiki/Configuration-file-explained) for more information about the configuration file.
+
 ```
 php artisan config:publish tcsehv/jwt-api-client
 ```
