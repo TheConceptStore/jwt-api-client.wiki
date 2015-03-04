@@ -31,6 +31,8 @@ $config = [
 
 When you've created the boilerplate and saved it into a file, it is time to setup a new connector. The constructor of this connector accepts an array (see above) or a string. This string contains an absolute location to a file, which contains the previous configuration.
 
+[Click here](https://github.com/TheConceptStore/jwt-api-client/wiki/Configuration-file-explained) for more information about the configuration file.
+
 An example:
 
 ```
